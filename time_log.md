@@ -1,0 +1,44 @@
+# Time and Resource log
+This isn't a strict log. I was thinking about almost all stages of developing a model, I logged what was I focused the most on a particular day.Otherwise it will be a mess.
+- ### May 5 
+    - recieved the assessment and worked to understand what is the task.
+    - explored unkown terms and learned a bit about satellite imagery.
+    - learnt a bit about EO and SAR.
+- ### May 6 
+    - Researched platforms for building the model.
+    - performed initial pre-processing.
+    - visualized some of the samples.
+- ### May 7 
+    - Explored open-source pre-trained image segmentation models.
+    - looked into various models and their trade-offs.
+    - decided to use dice loss or focal loss or both to address class imbalance.
+- ### May 8 
+    - pre-processed the dataset
+    - found out there was a corrupted file
+    - looked for name mis-alignments
+    - re-labelled target directoty
+    - feature engineering - computed 'diff' feature
+    - augmentation(i.e rotation, vertical and horizontal flips etc)
+    - computed pos_weight
+- ### May 9 
+    - not much on this day, since I had to vacate my hostel.
+    - did a little research on what platform to use to train the model. so far i had used google colab free-tier since I cant make international payments myself, i was looking for someone who can do international payments.
+- ### May 10
+    - realized there's not much time left to train various models with different parameters give the fact literally no compute at all.
+    - settled down with limited approach Unet, focused only on files with change labels, combined loss(dice and focal loss).
+- ### May 11
+    - Implemented training and testing pipeline.
+    - tried little experimentation to estimate time required to complete the training. ahh so bad and poor. it literally took entire runtime session for epoch but still couldnt complete
+- ### May 12
+    - again, spent almost a day to try to switch between platforms(ie kaggle, vast.ai etc). no platform have seamless integration with google drive apart from google colab.
+    since I'm using a mobile internet, I was limited with internet connectivity as well. considered Kaggle but couldn't afford to re-preprocess the full dataset.
+
+- ### May 13
+    - found someone who can do internation payments and got A100 GPU
+    - started model training alongside documentation.
+    - got access to google colab A100 GPU.
+    - trained model with different parameters.
+- ### May 14
+    - continued training with updated ideas.
+    - refactoring the code.
+    - documentation.
